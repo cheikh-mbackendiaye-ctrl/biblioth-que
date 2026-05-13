@@ -16,7 +16,7 @@ class Database {
         try {
 
             $this->connexion = new PDO(
-                "mysql:host=" . $this->host . ";dbname=" . $this->dbname,
+                "mysql:host=".$this->host.";dbname=".$this->dbname,
                 $this->username,
                 $this->password
             );
@@ -25,8 +25,6 @@ class Database {
                 PDO::ATTR_ERRMODE,
                 PDO::ERRMODE_EXCEPTION
             );
-
-            echo "Connexion réussie";
 
         } catch(PDOException $e) {
 
